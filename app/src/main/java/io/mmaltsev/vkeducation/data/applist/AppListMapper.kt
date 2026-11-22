@@ -11,4 +11,12 @@ class AppListMapper {
         category = dto.category,
         iconUrl = dto.icon,
     )
+
+    fun toDto(item: AppListItem): AppListItemDto = AppListItemDto(
+        id = item.id,
+        name = item.name,
+        category = item.category,
+        description = item.description,
+        icon = item.iconUrl,
+    )
 }
